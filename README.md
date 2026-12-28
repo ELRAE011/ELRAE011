@@ -10,7 +10,7 @@ Analista de Datos e Ingeniero en Computación. Trabajo con Power BI, SQL y Pytho
 |---|---|
 | [Demo de intranet](https://elrae011.github.io/#intranet) | Demo genérica con permisos por rol y API simulada. Datos inventados. |
 | [Ventas y pronóstico](https://github.com/ELRAE011/ventas-pronostico) | Limpieza, SQL y tres métodos de forecast con Python. Datos inventados. |
-| [Predicción de afluencia del Metro](https://github.com/ELRAE011/PrediccionMetro) | Regresión con Python y scikit-learn. Proyecto en equipo. |
+| [Predicción de afluencia del Metro](https://elrae011.github.io/metro/) | Pronóstico diario por línea y estación con datos abiertos, Python y scikit-learn. [Código](https://github.com/ELRAE011/PrediccionMetro) |
 | [Auditoría con triggers](https://github.com/ELRAE011/Proyecto-Triggers) | Registro de cambios en MariaDB. Proyecto en equipo. |
 
 ## Con qué trabajo
